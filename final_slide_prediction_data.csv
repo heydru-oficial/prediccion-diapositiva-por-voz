@@ -1,0 +1,733 @@
+ID,Audio File,Timestamp,Slide Number,Transcription,Pitch,Speed,Pause Duration,Slide Change
+1,talk1.mp3,0.57,Slide 1,How to stay motivated every day? Let’s break it down.,241.1,2.41,0.57,0
+2,talk1.mp3,11.11,,"First, motivation comes from having a clear goal.",210.19,2.29,0.21,0
+3,talk1.mp3,19.22,,Define what you truly want and why it matters to you.,183.53,2.29,0.26,0
+4,talk1.mp3,31.15,Slide 2,Step 1 - Create a strong daily routine.,239.5,2.51,1.13,1
+5,talk1.mp3,40.05,,Having a structured plan helps you stay focused.,192.93,2.52,0.3,0
+6,talk1.mp3,49.09,,Eliminate distractions and set specific times for your tasks.,231.71,2.52,0.4,0
+7,talk1.mp3,59.76,Slide 3,Step 2 - Find inspiration from others.,242.1,2.25,0.95,1
+8,talk1.mp3,66.98,,Surround yourself with people who uplift and challenge you.,180.5,2.42,0.47,0
+9,talk1.mp3,76.53,,"Listen to motivational talks, read books, and keep learning.",189.34,2.23,0.21,0
+10,talk1.mp3,85.26,,Finally…,110.82,2.19,0.13,0
+11,talk1.mp3,87.55,Slide 4,Step 3 - Celebrate small wins.,213.6,2.19,1.35,1
+12,talk1.mp3,93.52,,"Every achievement, no matter how small, keeps you going.",163.2,2.26,0.34,0
+13,talk1.mp3,102.41,,Recognize your progress and reward yourself.,203.21,2.3,0.18,0
+14,talk1.mp3,108.61,,"Remember, consistency beats short bursts of motivation.",129.71,2.49,0.28,0
+15,talk1.mp3,116.38,,"Start today, take one step at a time.",118.37,2.16,0.3,0
+16,talk1.mp3,123.91,,The key to success is persistence and discipline.,136.78,2.44,0.13,0
+17,talk1.mp3,132.67,,Every great achievement starts with a decision to begin.,124.85,2.35,0.39,0
+18,talk1.mp3,142.27,,Thank you for your time. Keep pushing forward!,120.46,2.23,0.54,0
+155,talk10.mp3,0.36,Slide 1,Today we’ll explore outliers — the unusual data points.,235.6,2.3,0.36,0
+156,talk10.mp3,9.83,,"Outliers can reveal errors, rare events, or breakthrough insights.",183.48,2.28,0.6,0
+157,talk10.mp3,19.04,,Let’s learn how to detect and handle them.,238.15,2.53,0.41,0
+158,talk10.mp3,29.18,Slide 2,Step 1 – Identify. Use plots like boxplots or scatter plots.,237.9,2.22,1.47,1
+159,talk10.mp3,40.14,,Look for values far from the rest — they stand out visually.,238.31,2.49,0.49,0
+160,talk10.mp3,54.2,Slide 3,Step 2 – Confirm. Use statistical rules: Z-score or IQR.,233.3,2.33,1.26,1
+161,talk10.mp3,64.48,,Z-scores > 3 or outside 1.5×IQR are good flags.,141.41,2.34,0.29,0
+162,talk10.mp3,74.87,Slide 4,Step 3 – Understand. Is the outlier an error or something meaningful?,239.5,2.24,1.37,1
+163,talk10.mp3,86.71,,"Check context: input mistake or a rare, valuable case?",172.07,2.37,0.32,0
+164,talk10.mp3,96.87,Slide 5,Step 4 – Act. Fix or keep it based on the goal.,236.7,2.25,1.02,1
+165,talk10.mp3,108.79,,"Replace errors, segment rare cases, or try robust models.",119.92,2.12,0.34,0
+166,talk10.mp3,117.46,Slide 6,Outliers aren’t always bad — they can lead to innovation.,238.8,2.23,0.5,0
+167,talk10.mp3,127.41,,Learn from what breaks the pattern.,249.28,2.1,0.39,0
+168,talk10.mp3,134.13,Slide 7,"Summary: Identify, Confirm, Understand, and Act.",244.2,2.56,1.32,1
+169,talk10.mp3,141.21,,Outliers are not just noise — they’re signals.,246.88,2.55,0.5,0
+170,talk11.mp3,0.22,Slide 1,Welcome! Today we’ll explore classification models in data mining.,237.1,2.28,0.22,0
+171,talk11.mp3,9.22,,These models predict categories — like spam vs. not spam.,192.17,2.44,0.21,0
+172,talk11.mp3,20.03,,Let’s go through how they work step by step.,217.73,2.26,0.35,0
+173,talk11.mp3,29.59,Slide 2,Step 1 – Prepare labeled data. Each record must have a known category.,236.2,2.41,0.84,1
+174,talk11.mp3,43.12,,"For example, emails labeled “spam” or “not spam.”",202.99,2.48,0.1,0
+175,talk11.mp3,52.75,Slide 3,Step 2 – Train your model. Feed it examples to learn from.,234.4,2.54,1.13,1
+176,talk11.mp3,66.17,,"Use algorithms like decision trees, SVMs, or k-NN.",182.87,2.29,0.36,0
+177,talk11.mp3,75.09,Slide 4,Step 3 – Test and validate. Check how well it predicts new data.,239.7,2.47,1.07,1
+178,talk11.mp3,89.43,,"Accuracy, precision, and recall are common metrics.",93.8,2.22,0.58,0
+179,talk11.mp3,97.48,Slide 5,Step 4 – Deploy and monitor. Use the model in real-world scenarios.,235.9,2.56,1.39,1
+180,talk11.mp3,111.18,,Keep track of performance and retrain if needed.,160.04,2.11,0.53,0
+181,talk11.mp3,118.58,Slide 6,"Classification is powerful in email filtering, fraud detection, and more.",238.4,2.38,0.17,0
+182,talk11.mp3,129.16,,It helps us automate decisions and spot patterns fast.,196.34,2.41,0.38,0
+183,talk11.mp3,139.62,Slide 7,"In short: prepare, train, test, deploy — and monitor.",243.3,2.42,1.16,1
+184,talk11.mp3,149.34,,That’s the lifecycle of a classification model.,196.79,2.16,0.39,0
+185,talk12.mp3,0.46,Slide 1,Time is our most valuable resource—but how well are we using it?,235.2,2.54,0.46,0
+186,talk12.mp3,13.81,,Let’s break down key strategies for managing your time effectively.,146.57,2.18,0.29,0
+187,talk12.mp3,24.54,Slide 2,Step 1 – Prioritize your tasks.,240.1,2.39,1.38,1
+188,talk12.mp3,31.01,,Use methods like Eisenhower Matrix or ABC method to identify importance.,240.38,2.2,0.33,0
+189,talk12.mp3,42.25,Slide 3,Step 2 – Set realistic deadlines.,237.4,2.24,0.87,1
+190,talk12.mp3,48.54,,Give yourself buffer time and account for the unexpected.,112.61,2.36,0.53,0
+191,talk12.mp3,58.92,Slide 4,Step 3 – Avoid multitasking.,241.6,2.29,1.27,1
+192,talk12.mp3,64.4,,Focus on one task at a time to improve efficiency and quality.,167.56,2.17,0.58,0
+193,talk12.mp3,76.61,Slide 5,Step 4 – Use time-blocking or Pomodoro technique.,232.1,2.18,1.05,1
+194,talk12.mp3,84.31,,Structure your day with dedicated work sessions and short breaks.,199.0,2.3,0.22,0
+195,talk12.mp3,95.47,Slide 6,Step 5 – Reflect and adjust.,239.8,2.45,1.31,1
+196,talk12.mp3,102.32,,Review your week: What worked? What needs change?,200.03,2.52,0.55,0
+197,talk12.mp3,111.54,Slide 7,Time management isn’t about doing more—it’s about doing what matters.,243.5,2.14,0.58,0
+198,talk12.mp3,121.04,,Make every minute count.,192.03,2.28,0.32,0
+199,talk13.mp3,0.26,Slide 1,"Emotional intelligence is the ability to recognize, understand, and manage emotions.",234.6,2.15,0.26,0
+200,talk13.mp3,10.76,,"It plays a key role in leadership, communication, and personal success.",130.42,2.11,0.36,0
+201,talk13.mp3,21.98,Slide 2,Step 1 – Self-awareness.,240.1,2.41,1.28,1
+202,talk13.mp3,26.35,,Pay attention to your emotional triggers and how they affect your behavior.,110.77,2.38,0.24,0
+203,talk13.mp3,39.58,Slide 3,Step 2 – Self-regulation.,237.3,2.18,0.99,1
+204,talk13.mp3,43.45,,Learn to pause before reacting. Practice breathing and reframing techniques.,189.93,2.21,0.13,0
+205,talk13.mp3,54.38,Slide 4,Step 3 – Empathy.,239.5,2.11,1.46,1
+206,talk13.mp3,58.29,,Understand others’ emotions and perspectives without judgment.,183.88,2.49,0.29,0
+207,talk13.mp3,67.1,Slide 5,Step 4 – Social skills.,233.6,2.55,1.34,1
+208,talk13.mp3,72.82,,"Communicate clearly, resolve conflicts, and build strong relationships.",114.59,2.16,0.26,0
+209,talk13.mp3,81.13,Slide 6,Step 5 – Motivation.,241.0,2.21,0.9,1
+210,talk13.mp3,85.18,,"Set personal goals, stay optimistic, and bounce back from setbacks.",201.35,2.51,0.26,0
+211,talk13.mp3,97.12,Slide 7,"Emotional intelligence is a skill—and like any skill, it can be developed.",244.2,2.53,1.18,1
+212,talk13.mp3,110.38,,Practice daily and observe the positive impact it brings to your life.,160.1,2.3,0.25,0
+213,talk15.mp3,0.59,Slide 1,Want your ideas to stick? It’s all about clarity and emotion.,235.2,2.12,0.59,0
+214,talk15.mp3,10.89,,Let’s learn how to present with impact.,195.18,2.12,0.31,0
+215,talk15.mp3,18.29,Slide 2,Step 1 – Start with a hook.,240.7,2.37,1.04,1
+216,talk15.mp3,25.79,,"Begin with a question, a bold fact, or a story to grab attention.",223.17,2.28,0.39,0
+217,talk15.mp3,39.61,Slide 3,Step 2 – Be concise.,233.8,2.11,1.11,1
+218,talk15.mp3,44.35,,Use simple language and focus on one idea per slide.,113.01,2.37,0.22,0
+219,talk15.mp3,55.66,Slide 4,"Step 3 – Use visuals to support, not distract.",238.4,2.11,1.15,1
+220,talk15.mp3,64.25,,"Charts, images, and icons can make your point stronger.",88.16,2.47,0.46,0
+221,talk15.mp3,74.68,Slide 5,Step 4 – Practice delivery.,236.7,2.24,0.9,1
+222,talk15.mp3,79.62,,Rehearse with a timer and record yourself to improve tone and rhythm.,213.55,2.12,0.14,0
+223,talk15.mp3,91.49,Slide 6,"Finally, engage your audience.",244.1,2.37,0.97,1
+224,talk15.mp3,95.69,,"Ask questions, pause for reflection, and invite participation.",185.6,2.29,0.13,0
+225,talk15.mp3,103.94,Slide 7,Presenting is not just sharing—it’s inspiring action.,239.6,2.55,0.4,0
+226,talk15.mp3,112.06,,Deliver your ideas with confidence and purpose.,200.44,2.35,0.47,0
+227,talk16.mp3,0.21,Slide 1,Bias in data can lead to unfair or incorrect models.,238.1,2.23,0.21,0
+228,talk16.mp3,10.29,,"Today, we’ll explore how to detect and reduce bias in your dataset.",223.3,2.43,0.52,0
+229,talk16.mp3,24.13,Slide 2,Step 1 – Understand the source of your data.,243.7,2.23,1.35,1
+230,talk16.mp3,33.26,,Ask: Who collected it? Under what conditions? What’s missing?,217.46,2.52,0.52,0
+231,talk16.mp3,44.35,Slide 3,Step 2 – Check for representation issues.,234.4,2.27,1.37,1
+232,talk16.mp3,51.37,,Are certain groups underrepresented or overrepresented?,243.55,2.36,0.21,0
+233,talk16.mp3,58.52,Slide 4,Step 3 – Visualize key variables.,240.0,2.12,1.09,1
+234,talk16.mp3,64.56,,"Use histograms, box plots, or scatter plots to spot patterns.",173.43,2.3,0.58,0
+235,talk16.mp3,75.39,Slide 5,Step 4 – Analyze correlations.,235.6,2.49,0.98,1
+236,talk16.mp3,80.93,,Correlation matrices can reveal hidden imbalances.,165.6,2.48,0.2,0
+237,talk16.mp3,88.47,Slide 6,Step 5 – Use fairness metrics.,239.4,2.2,1.16,1
+238,talk16.mp3,94.53,,Test your model for disparate impact or equal opportunity.,151.31,2.21,0.41,0
+239,talk16.mp3,104.28,Slide 7,"Finally, always document assumptions and limitations.",241.8,2.48,1.22,1
+240,talk16.mp3,110.81,,Transparency helps you build trust and accountability.,110.36,2.53,0.16,0
+241,talk17.mp3,0.24,Slide 1,Ever wondered how businesses group customers for targeted marketing?,237.6,2.14,0.24,0
+242,talk17.mp3,8.71,,"Today, we’ll learn about customer segmentation using clustering.",179.48,2.31,0.22,0
+243,talk17.mp3,17.67,Slide 2,"Step 1 – Collect key features like age, spending, and frequency.",240.2,2.26,1.04,1
+244,talk17.mp3,28.64,,These attributes form the base of your customer profile.,130.71,2.51,0.31,0
+245,talk17.mp3,39.26,Slide 3,Step 2 – Normalize the data.,236.9,2.14,0.94,1
+246,talk17.mp3,44.97,,Standardization ensures fair comparison across features.,237.02,2.2,0.21,0
+247,talk17.mp3,51.58,Slide 4,"Step 3 – Choose a clustering algorithm, like K-Means.",241.0,2.45,0.95,1
+248,talk17.mp3,61.33,,K-Means finds patterns by minimizing intra-group distance.,181.23,2.12,0.3,0
+249,talk17.mp3,69.13,Slide 5,Step 4 – Determine the optimal number of clusters.,238.6,2.33,1.44,1
+250,talk17.mp3,78.7,,Use the elbow method or silhouette score to decide.,182.82,2.31,0.58,0
+251,talk17.mp3,88.93,Slide 6,Step 5 – Interpret and label your clusters.,243.3,2.26,1.32,1
+252,talk17.mp3,96.9,,Give each group a name based on common characteristics.,143.56,2.28,0.22,0
+253,talk17.mp3,105.82,Slide 7,These insights help in personalized marketing and better service.,239.8,2.35,0.13,0
+254,talk17.mp3,115.14,,Clustering reveals hidden patterns that drive smarter decisions.,93.58,2.18,0.26,0
+255,talk18.mp3,0.23,Slide 1,How do we know if a predictive model is good? Let’s explore model evaluation.,236.2,2.37,0.23,0
+256,talk18.mp3,14.8,,"Without evaluation, even the most accurate model could be misleading.",90.24,2.48,0.35,0
+257,talk18.mp3,26.53,Slide 2,"Step 1 – Choose the right metrics: accuracy, precision, recall, or F1 score.",239.0,2.45,1.1,1
+258,talk18.mp3,40.71,,Your choice depends on the problem: classification or regression.,154.85,2.17,0.53,0
+259,talk18.mp3,50.24,Slide 3,Step 2 – Split your dataset into training and testing sets.,234.6,2.17,1.16,1
+260,talk18.mp3,60.75,,This helps avoid overfitting and ensures generalization.,98.95,2.23,0.28,0
+261,talk18.mp3,68.5,Slide 4,Step 3 – Use cross-validation for more robust results.,241.1,2.27,1.06,1
+262,talk18.mp3,77.51,,K-fold cross-validation reduces bias and variance.,185.13,2.29,0.26,0
+263,talk18.mp3,84.7,Slide 5,Step 4 – Analyze confusion matrix or error metrics.,237.4,2.42,1.3,1
+264,talk18.mp3,94.49,,"This gives insight into false positives, negatives, and model behavior.",230.36,2.13,0.45,0
+265,talk18.mp3,104.44,Slide 6,Step 5 – Visualize performance with ROC curves or residual plots.,244.0,2.12,0.82,1
+266,talk18.mp3,114.73,,AUC values close to 1 mean strong predictive power.,230.68,2.28,0.3,0
+267,talk18.mp3,124.48,Slide 7,Evaluating is not a final step—it informs improvement.,239.7,2.43,0.96,1
+268,talk18.mp3,133.27,,Use feedback to refine models and boost results continuously.,193.74,2.19,0.45,0
+269,talk19.mp3,0.48,Slide 1,What is dimensionality reduction? It’s the process of simplifying data by reducing its variables.,238.1,2.4,0.48,0
+270,talk19.mp3,15.13,,Too many features can lead to overfitting and slow computation.,119.85,2.22,0.25,0
+271,talk19.mp3,25.71,Slide 2,Step 1 – Use feature selection to keep only the most relevant variables.,240.5,2.51,1.07,1
+272,talk19.mp3,39.95,,Techniques include correlation analysis and recursive elimination.,227.39,2.52,0.25,0
+273,talk19.mp3,48.55,Slide 3,Step 2 – Apply feature extraction to create new compact features.,237.9,2.24,1.04,1
+274,talk19.mp3,59.57,,PCA (Principal Component Analysis) is the most popular method.,231.21,2.21,0.46,0
+275,talk19.mp3,69.36,Slide 4,Step 3 – Visualize high-dimensional data in 2D or 3D.,242.2,2.29,1.27,1
+276,talk19.mp3,79.77,,t-SNE or UMAP are great for clustering and pattern discovery.,117.45,2.21,0.59,0
+277,talk19.mp3,90.64,Slide 5,Step 4 – Balance simplicity and performance.,236.7,2.41,1.4,1
+278,talk19.mp3,98.3,,The goal is to reduce complexity without losing predictive power.,206.68,2.49,0.43,0
+279,talk19.mp3,109.78,Slide 6,"In summary, reduce dimensions to focus on what truly matters.",241.0,2.41,0.81,1
+280,talk19.mp3,120.67,,"Simpler models are faster, more stable, and easier to interpret.",132.28,2.48,0.56,0
+19,talk2.mp3,0.18,Slide 1,Let’s explore how to improve your communication.,230.2,2.33,0.18,0
+20,talk2.mp3,7.57,,Great communication starts with listening.,155.1,2.24,0.4,0
+21,talk2.mp3,12.8,,"Focus on the speaker, not your reply.",234.79,2.38,0.43,0
+22,talk2.mp3,21.03,Slide 2,Step 1 – Listen more than you speak.,218.9,2.3,1.09,1
+23,talk2.mp3,29.37,,"Ask to understand, not just to respond.",168.66,2.18,0.45,0
+24,talk2.mp3,37.07,Slide 3,Step 2 – Be clear and concise.,233.4,2.15,1.16,1
+25,talk2.mp3,43.87,,Avoid jargon. Keep your words simple.,116.01,2.36,0.35,0
+26,talk2.mp3,50.03,,Clear speech = better understanding.,97.7,2.52,0.1,0
+27,talk2.mp3,56.58,Slide 4,Step 3 – Watch your body language.,237.7,2.26,1.15,1
+28,talk2.mp3,63.79,,Eye contact shows confidence.,199.87,2.44,0.43,0
+29,talk2.mp3,68.1,,Your posture speaks before your words.,148.16,2.41,0.12,0
+30,talk2.mp3,75.11,Slide 5,Step 4 – Adapt to your audience.,231.6,2.53,0.82,1
+31,talk2.mp3,83.29,,Match your tone and message to their needs.,220.6,2.48,0.59,0
+32,talk2.mp3,92.11,,What works for one person may confuse another.,193.82,2.36,0.31,0
+33,talk2.mp3,101.12,Slide 6,Step 5 – Practice daily.,232.2,2.41,0.92,1
+34,talk2.mp3,106.83,,Small improvements build strong habits.,216.38,2.52,0.55,0
+281,talk20.mp3,0.18,Slide 1,Clustering is the process of grouping similar data points.,237.2,2.29,0.18,0
+282,talk20.mp3,9.49,,It helps discover natural patterns without labeled data.,217.44,2.17,0.48,0
+283,talk20.mp3,18.07,Slide 2,Step 1 – Use K-Means for simple and fast clustering.,240.9,2.44,1.14,1
+284,talk20.mp3,28.77,,Choose the number of clusters (k) and let the algorithm assign points.,249.54,2.27,0.24,0
+285,talk20.mp3,41.77,Slide 3,Step 2 – Apply Hierarchical Clustering for dendrograms.,239.3,2.41,1.33,1
+286,talk20.mp3,50.31,,It builds a tree structure showing how clusters are nested.,89.95,2.23,0.27,0
+287,talk20.mp3,61.04,Slide 4,Step 3 – Use DBSCAN to find clusters of varying shapes.,242.0,2.14,1.18,1
+288,talk20.mp3,71.67,,It’s great for detecting noise and irregular groupings.,233.07,2.56,0.54,0
+289,talk20.mp3,81.85,Slide 5,Step 4 – Evaluate clusters with silhouette score or inertia.,236.8,2.17,1.4,1
+290,talk20.mp3,91.57,,"The higher the score, the better the clustering.",187.73,2.56,0.42,0
+291,talk20.mp3,101.64,Slide 6,"In summary: K-Means, Hierarchical, and DBSCAN each have strengths.",241.4,2.56,1.29,1
+292,talk20.mp3,111.64,,Choose the right one based on your data and objectives.,245.61,2.47,0.13,0
+293,talk21.mp3,0.22,Slide 1,Decision trees are powerful tools for classification and regression.,239.5,2.41,0.22,0
+294,talk21.mp3,9.87,,They split data into branches based on feature values.,161.73,2.37,0.35,0
+295,talk21.mp3,19.27,,"Today, we’ll explore how they work and when to use them.",224.82,2.5,0.26,0
+296,talk21.mp3,32.42,Slide 2,Step 1 – Start with the root node.,236.4,2.24,1.37,1
+297,talk21.mp3,40.45,,This is where the first decision is made based on the most informative feature.,95.3,2.32,0.35,0
+298,talk21.mp3,55.75,Slide 3,Step 2 – Use Gini or Entropy to evaluate splits.,238.7,2.39,1.38,1
+299,talk21.mp3,66.23,,The goal is to reduce impurity in child nodes.,140.32,2.29,0.23,0
+300,talk21.mp3,76.08,Slide 4,Step 3 – Prune the tree to avoid overfitting.,241.0,2.3,1.02,1
+301,talk21.mp3,85.12,,Remove unnecessary branches that don’t improve performance.,96.06,2.25,0.17,0
+302,talk21.mp3,92.83,Slide 5,Step 4 – Interpret the model.,230.8,2.36,0.96,1
+303,talk21.mp3,99.43,,Decision trees are easy to visualize and explain.,245.93,2.5,0.53,0
+304,talk21.mp3,108.93,Slide 6,Step 5 – Use Random Forest for better accuracy.,243.6,2.19,0.93,1
+305,talk21.mp3,117.53,,"It’s an ensemble of many decision trees, reducing variance.",219.8,2.54,0.15,0
+306,talk21.mp3,127.81,Slide 7,Evaluate the model using cross-validation.,237.2,2.42,0.49,0
+307,talk21.mp3,133.5,,"Check accuracy, precision, recall, and confusion matrix.",225.67,2.48,0.5,0
+308,talk21.mp3,142.0,Slide 8,"In summary: build, evaluate, prune, and optimize your tree.",240.1,2.36,1.06,1
+309,talk21.mp3,151.26,,Decision trees are both practical and interpretable.,239.76,2.46,0.16,0
+310,talk22.mp3,0.42,Slide 1,Neural networks are inspired by how the human brain works.,238.2,2.11,0.42,0
+311,talk22.mp3,9.98,,They consist of layers of nodes called neurons.,99.04,2.48,0.52,0
+312,talk22.mp3,18.88,,Let’s explore how they learn from data.,148.62,2.12,0.39,0
+313,talk22.mp3,26.11,Slide 2,Step 1 – Input layer receives features from your dataset.,236.8,2.52,0.87,1
+314,talk22.mp3,37.24,,Each input is assigned a weight.,96.72,2.56,0.33,0
+315,talk22.mp3,44.66,Slide 3,Step 2 – Hidden layers perform transformations.,239.3,2.24,0.84,1
+316,talk22.mp3,51.5,,Activation functions decide how signals move forward.,119.78,2.2,0.12,0
+317,talk22.mp3,59.11,Slide 4,Step 3 – Output layer gives predictions.,241.6,2.46,1.01,1
+318,talk22.mp3,66.63,,"In classification, it could be a label like “spam” or “not spam”.",122.85,2.22,0.14,0
+319,talk22.mp3,78.97,Slide 5,Step 4 – Use backpropagation to learn.,233.4,2.5,0.92,1
+320,talk22.mp3,86.72,,The network adjusts weights to minimize error.,162.4,2.15,0.25,0
+321,talk22.mp3,94.06,Slide 6,Step 5 – Train with epochs and batches.,242.0,2.16,0.89,1
+322,talk22.mp3,101.63,,Repeat learning cycles until the model converges.,129.31,2.56,0.17,0
+323,talk22.mp3,109.76,Slide 7,Neural networks need large datasets and tuning.,237.1,2.41,0.45,0
+324,talk22.mp3,117.49,,"Choose the right architecture, learning rate, and optimizer.",101.66,2.5,0.5,0
+325,talk22.mp3,127.5,Slide 8,In summary: Input → Hidden → Output + Training loop.,240.5,2.25,1.44,1
+326,talk22.mp3,137.3,,"Neural networks power image recognition, NLP, and more.",112.64,2.42,0.15,0
+327,talk23.mp3,0.17,Slide 1,Clustering groups similar data points without using labels.,234.7,2.38,0.17,0
+328,talk23.mp3,8.87,,K-means is one of the most popular clustering algorithms.,109.3,2.38,0.54,0
+329,talk23.mp3,18.41,,It works by dividing data into k groups based on similarity.,245.56,2.42,0.36,0
+330,talk23.mp3,31.29,Slide 2,"Step 1 – Choose the number of clusters, k.",237.9,2.37,1.47,1
+331,talk23.mp3,40.58,,"For example, divide customers into 3 spending categories.",210.28,2.3,0.15,0
+332,talk23.mp3,49.87,Slide 3,Step 2 – Initialize cluster centers randomly.,239.8,2.23,1.4,1
+333,talk23.mp3,57.09,,These centers are called centroids.,244.68,2.46,0.53,0
+334,talk23.mp3,63.76,Slide 4,Step 3 – Assign each data point to the nearest centroid.,241.2,2.21,1.4,1
+335,talk23.mp3,74.59,,This forms temporary clusters.,157.56,2.42,0.41,0
+336,talk23.mp3,79.89,Slide 5,Step 4 – Recalculate centroids as the mean of each cluster.,233.3,2.21,1.16,1
+337,talk23.mp3,90.47,,Then reassign data points and repeat the process.,130.93,2.39,0.16,0
+338,talk23.mp3,100.12,Slide 6,Step 5 – Stop when assignments no longer change.,240.4,2.45,1.45,1
+339,talk23.mp3,109.8,,That means the clusters have stabilized.,216.72,2.2,0.23,0
+340,talk23.mp3,115.62,Slide 7,"Use K-means for market segmentation, image compression, and more.",238.1,2.13,0.17,0
+341,talk23.mp3,124.07,,"It’s fast, simple, and works well with numeric data.",138.83,2.16,0.23,0
+342,talk24.mp3,0.29,Slide 1,Decision trees help us make predictions by asking simple questions.,235.2,2.38,0.29,0
+343,talk24.mp3,11.06,,"They split data into branches, just like a flowchart.",134.4,2.5,0.57,0
+344,talk24.mp3,21.11,,Let’s explore how they work step by step.,123.36,2.12,0.41,0
+345,talk24.mp3,29.44,Slide 2,Step 1 – Choose the best feature to split your data.,239.1,2.44,1.06,1
+346,talk24.mp3,41.4,,This is based on something called “information gain”.,106.4,2.26,0.46,0
+347,talk24.mp3,50.33,Slide 3,Step 2 – Split the dataset based on that feature’s values.,234.5,2.32,1.18,1
+348,talk24.mp3,61.74,,"For example, yes/no questions like “Is age > 30?”.",127.32,2.53,0.47,0
+349,talk24.mp3,72.78,Slide 4,Step 3 – Repeat the process until no further splits improve results.,240.7,2.25,1.28,1
+350,talk24.mp3,84.77,,This forms a tree where each leaf gives a prediction.,143.63,2.32,0.42,0
+351,talk24.mp3,94.98,Slide 5,Decision trees are easy to understand and interpret.,237.3,2.11,0.27,0
+352,talk24.mp3,102.82,,They work well for classification and regression tasks.,196.21,2.14,0.6,0
+353,talk24.mp3,110.38,,"But they can overfit, so we often prune them.",95.32,2.22,0.23,0
+354,talk24.mp3,119.19,Slide 6,"Use decision trees when you need transparent, rule-based decisions.",242.1,2.11,0.24,0
+355,talk25.mp3,0.57,Slide 1,Neural networks are machine learning models inspired by the human brain.,236.8,2.39,0.57,0
+356,talk25.mp3,11.95,,They’re made of layers of nodes called neurons.,119.73,2.3,0.11,0
+357,talk25.mp3,20.28,,Each neuron processes inputs and passes signals forward.,218.49,2.36,0.45,0
+358,talk25.mp3,29.23,Slide 2,Step 1 – The input layer receives raw data.,239.2,2.18,0.86,1
+359,talk25.mp3,38.16,,Each input is weighted before passing to the next layer.,109.24,2.24,0.52,0
+360,talk25.mp3,48.85,Slide 3,Step 2 – Hidden layers transform the input through activation functions.,241.5,2.41,1.09,1
+361,talk25.mp3,60.8,,"These functions introduce non-linearity, helping the network learn.",141.54,2.55,0.59,0
+362,talk25.mp3,70.54,Slide 4,Step 3 – The output layer provides the final prediction.,237.6,2.12,0.99,1
+363,talk25.mp3,80.13,,"It could be a class label, a number, or even an image.",227.67,2.52,0.51,0
+364,talk25.mp3,93.51,Slide 5,Neural networks improve by training with data.,235.2,2.37,0.42,0
+365,talk25.mp3,101.04,,Backpropagation adjusts weights to minimize prediction errors.,110.56,2.36,0.42,0
+366,talk25.mp3,108.28,,"They’re behind tools like image recognition, translation, and more.",98.65,2.33,0.16,0
+367,talk25.mp3,118.2,Slide 6,"In summary, neural networks are powerful, flexible, and evolving fast.",243.3,2.13,0.93,1
+368,talk26.mp3,0.59,Slide 1,Clustering is an unsupervised learning method that groups similar data points.,239.1,2.14,0.59,0
+369,talk26.mp3,11.24,,It’s like sorting photos into albums without labels.,164.95,2.38,0.56,0
+370,talk26.mp3,19.72,,The goal is to discover structure in data.,134.9,2.26,0.32,0
+371,talk26.mp3,28.8,Slide 2,Step 1 – Choose the features that define your data points.,236.7,2.53,1.33,1
+372,talk26.mp3,41.0,,"For example, in customer segmentation, you might use age, income, and behavior.",177.96,2.29,0.28,0
+373,talk26.mp3,54.27,Slide 3,Step 2 – Select a clustering algorithm.,241.4,2.17,1.49,1
+374,talk26.mp3,61.23,,"K-means, DBSCAN, and hierarchical clustering are popular options.",217.63,2.43,0.45,0
+375,talk26.mp3,70.9,Slide 4,Step 3 – Let the algorithm assign clusters based on similarity.,238.6,2.24,1.34,1
+376,talk26.mp3,81.59,,Each point is assigned to the cluster with the closest center or density.,107.63,2.35,0.13,0
+377,talk26.mp3,95.93,Slide 5,Step 4 – Analyze the resulting clusters.,234.9,2.43,1.24,1
+378,talk26.mp3,103.55,,Look for patterns and meaningful groupings that can guide decisions.,180.82,2.52,0.33,0
+379,talk26.mp3,114.91,,"For example, targeting a specific cluster for marketing.",168.41,2.47,0.56,0
+380,talk26.mp3,124.83,Slide 6,Step 5 – Visualize your clusters to better understand your data.,237.7,2.42,1.46,1
+381,talk26.mp3,136.5,,"Use scatter plots, PCA, or t-SNE to show separation between clusters.",108.77,2.42,0.26,0
+382,talk26.mp3,148.27,,Good clustering reveals hidden structures that weren’t obvious before.,187.96,2.54,0.36,0
+383,talk26.mp3,159.31,Slide 7,In summary: clustering helps group data intuitively and visually.,244.1,2.24,1.24,1
+384,talk26.mp3,168.54,,"It’s useful in marketing, biology, image analysis, and more.",130.15,2.1,0.59,0
+385,talk27.mp3,0.28,Slide 1,Decision Trees are models that help us make predictions based on data.,237.5,2.23,0.28,0
+386,talk27.mp3,12.09,,Imagine a flowchart that splits based on questions at each step.,165.49,2.2,0.34,0
+387,talk27.mp3,22.74,,Each branch represents a decision path leading to a result.,98.57,2.41,0.28,0
+388,talk27.mp3,34.31,Slide 2,Step 1 – Select a target variable you want to predict.,236.2,2.4,1.24,1
+389,talk27.mp3,46.05,,"This could be churn, income level, or product choice.",160.83,2.38,0.43,0
+390,talk27.mp3,56.13,Slide 3,Step 2 – Choose features that affect the outcome.,239.8,2.11,0.9,1
+391,talk27.mp3,64.5,,"Age, location, or transaction history could be your variables.",135.57,2.44,0.23,0
+392,talk27.mp3,75.28,Slide 4,Step 3 – Build the tree by splitting data on key questions.,233.6,2.25,1.37,1
+393,talk27.mp3,87.01,,"For example, is income > $50K? Yes goes left, no goes right.",220.69,2.41,0.16,0
+394,talk27.mp3,100.3,Slide 5,Step 4 – Prune the tree to avoid overfitting.,240.4,2.36,0.89,1
+395,talk27.mp3,109.52,,Too many branches may memorize data instead of generalizing it.,94.4,2.26,0.12,0
+396,talk27.mp3,120.18,Slide 6,Step 5 – Evaluate the model’s accuracy.,238.3,2.16,0.97,1
+397,talk27.mp3,127.19,,"Use metrics like accuracy, precision, and confusion matrix.",154.07,2.14,0.53,0
+398,talk27.mp3,135.07,,"A good tree is simple, interpretable, and effective.",160.64,2.49,0.55,0
+399,talk27.mp3,144.83,Slide 7,Decision Trees are great for explaining decisions to non-technical teams.,243.1,2.53,1.22,1
+400,talk27.mp3,156.0,,"They’re used in finance, medicine, marketing, and more.",204.63,2.4,0.33,0
+401,talk27.mp3,164.37,,"Simple to understand, yet powerful in practice.",179.76,2.15,0.14,0
+402,talk28.mp3,0.44,Slide 1,Can data predict the winner of a game? Let’s explore how sports analytics works.,239.8,2.29,0.44,0
+403,talk28.mp3,14.69,,"Teams collect stats on players, weather, past matches, and more.",195.09,2.44,0.51,0
+404,talk28.mp3,25.37,,"By analyzing these patterns, we can predict outcomes with surprising accuracy.",213.21,2.46,0.22,0
+405,talk28.mp3,38.32,Slide 2,"Step 1 – Gather data like goals scored, passes, and injuries.",237.2,2.16,1.36,1
+406,talk28.mp3,49.03,,External factors like location or crowd size also matter.,227.26,2.1,0.52,0
+407,talk28.mp3,58.01,Slide 3,Step 2 – Choose a model like logistic regression or random forest.,241.5,2.43,0.88,1
+408,talk28.mp3,70.72,,These models learn patterns from past games to predict winners.,136.79,2.27,0.22,0
+409,talk28.mp3,81.49,Slide 4,Step 3 – Test your model using real past matches.,232.9,2.22,1.04,1
+410,talk28.mp3,91.21,,Check if predictions match actual results – that’s validation.,173.77,2.11,0.2,0
+411,talk28.mp3,100.17,Slide 5,Step 4 – Use it to predict future games.,236.4,2.35,0.82,1
+412,talk28.mp3,109.79,,"This helps coaches, fans, and even fantasy leagues.",223.62,2.5,0.56,0
+413,talk28.mp3,118.87,Slide 6,But remember: unexpected events still happen!,233.1,2.55,0.51,0
+414,talk28.mp3,125.91,,"That’s what keeps sports exciting, despite all the data.",248.26,2.36,0.48,0
+415,talk29.mp3,0.12,Slide 1,What makes a song go viral? Let’s analyze hit music data.,237.2,2.34,0.12,0
+416,talk29.mp3,11.67,,"We look at features like tempo, danceability, and energy.",231.77,2.14,0.52,0
+417,talk29.mp3,20.25,,Platforms like Spotify provide this data for every track.,146.29,2.36,0.32,0
+418,talk29.mp3,30.21,Slide 2,Step 1 – Collect song metrics and chart positions over time.,236.9,2.28,0.86,1
+419,talk29.mp3,41.33,,We focus on high-performing songs in the top 100.,117.2,2.38,0.37,0
+420,talk29.mp3,51.52,Slide 3,Step 2 – Visualize patterns: are hits faster? More upbeat?,233.0,2.28,1.01,1
+421,talk29.mp3,61.77,,Scatter plots and heatmaps reveal musical trends.,165.75,2.21,0.48,0
+422,talk29.mp3,69.84,Slide 4,Step 3 – Train a classifier to detect “viral” potential.,240.2,2.14,1.44,1
+423,talk29.mp3,79.2,,Use features like lyrics positivity and social media buzz.,207.37,2.25,0.19,0
+424,talk29.mp3,89.02,Slide 5,Step 4 – Validate your model against known hits.,234.0,2.15,1.14,1
+425,talk29.mp3,97.5,,Check accuracy: does it match the top 10 of the month?,166.27,2.18,0.19,0
+426,talk29.mp3,107.91,Slide 6,"Music is data, too – and we can learn what people love.",228.4,2.56,0.13,0
+35,talk3.mp3,0.46,Slide 1,Let’s build powerful daily habits for a better life.,230.5,2.29,0.46,0
+36,talk3.mp3,9.68,,"It all starts with small, consistent actions.",129.87,2.25,0.39,0
+37,talk3.mp3,16.93,,"Focus on routines, not motivation.",199.24,2.11,0.5,0
+38,talk3.mp3,22.54,Slide 2,Step 1 – Start your day with intention.,218.4,2.49,1.09,1
+39,talk3.mp3,31.41,,Wake up early and avoid your phone for the first hour.,128.57,2.47,0.33,0
+40,talk3.mp3,43.4,,"Journal, plan your day, and set a simple goal.",239.95,2.15,0.34,0
+41,talk3.mp3,52.63,Slide 3,Step 2 – Move your body.,231.7,2.37,0.94,1
+42,talk3.mp3,59.3,,"Stretch, walk, or do a short workout.",190.0,2.32,0.58,0
+43,talk3.mp3,66.71,,Physical activity boosts mood and focus.,138.54,2.16,0.45,0
+44,talk3.mp3,73.47,Slide 4,Step 3 – Fuel yourself wisely.,229.2,2.56,1.2,1
+45,talk3.mp3,80.58,,Choose whole foods and drink more water.,129.47,2.2,0.53,0
+46,talk3.mp3,87.52,,Avoid sugar crashes that drain your energy.,116.5,2.13,0.34,0
+47,talk3.mp3,95.28,Slide 5,Step 4 – Protect your focus.,237.3,2.38,1.37,1
+48,talk3.mp3,101.77,,Turn off notifications and create quiet work blocks.,199.62,2.44,0.37,0
+49,talk3.mp3,110.45,,One task at a time beats multitasking.,121.09,2.12,0.31,0
+50,talk3.mp3,118.25,Slide 6,Step 5 – Reflect and reset.,239.6,2.41,1.44,1
+51,talk3.mp3,124.64,,"Before bed, review your day and prep for tomorrow.",183.23,2.35,0.2,0
+52,talk3.mp3,134.22,,Consistency compounds into transformation.,128.66,2.15,0.51,0
+427,talk30.mp3,0.39,Slide 1,Credit card fraud is a serious issue – let’s analyze how to detect it.,238.6,2.31,0.39,0
+428,talk30.mp3,14.77,,"Millions of transactions happen daily, and only a few are fraudulent.",164.72,2.35,0.52,0
+429,talk30.mp3,25.96,,Data mining can help us find unusual behavior.,223.31,2.51,0.11,0
+430,talk30.mp3,35.5,Slide 2,Step 1 – Collect and preprocess transaction data.,234.7,2.56,0.94,1
+431,talk30.mp3,44.67,,"We anonymize data and convert times, amounts, and locations.",144.63,2.37,0.39,0
+432,talk30.mp3,54.99,Slide 3,Step 2 – Explore behavior: is the user spending at odd times or places?,236.2,2.48,1.18,1
+433,talk30.mp3,70.13,,Unusual spending spikes or distant purchases raise flags.,226.87,2.25,0.26,0
+434,talk30.mp3,79.04,Slide 4,Step 3 – Use unsupervised learning to detect anomalies.,239.0,2.24,1.19,1
+435,talk30.mp3,88.08,,Clustering techniques like DBSCAN can group normal vs. abnormal.,152.12,2.29,0.4,0
+436,talk30.mp3,97.85,Slide 5,Step 4 – Train a classifier on past known frauds.,233.6,2.41,0.94,1
+437,talk30.mp3,108.29,,Models like Random Forest or SVM work well here.,139.16,2.42,0.11,0
+438,talk30.mp3,119.06,Slide 6,Step 5 – Assess precision: false positives are expensive.,237.1,2.25,1.44,1
+439,talk30.mp3,128.15,,We aim to block frauds without affecting good users.,159.91,2.16,0.41,0
+440,talk30.mp3,137.54,Slide 7,Always monitor and retrain – fraudsters adapt over time.,235.2,2.4,1.06,1
+441,talk30.mp3,147.27,,This loop of detection and prevention keeps systems secure.,210.8,2.16,0.47,0
+442,talk30.mp3,156.04,,Thanks for learning! Keep your data safe and smart.,105.79,2.37,0.44,0
+443,talk31.mp3,0.2,Slide 1,Social media is full of opinions—let’s analyze their sentiment.,237.9,2.42,0.2,0
+444,talk31.mp3,9.81,,Understanding user sentiment helps brands and governments respond better.,117.41,2.43,0.28,0
+445,talk31.mp3,19.35,,We’ll walk through how data mining makes this possible.,241.99,2.45,0.16,0
+446,talk31.mp3,30.22,Slide 2,"Step 1 – Collect posts from Twitter, Facebook, Reddit, or YouTube.",235.7,2.51,1.42,1
+447,talk31.mp3,42.49,,"APIs help stream content with hashtags, keywords, or topics.",113.96,2.33,0.44,0
+448,talk31.mp3,52.46,Slide 3,"Step 2 – Clean the text: remove emojis, links, and special characters.",238.6,2.44,0.98,1
+449,talk31.mp3,65.59,,"We normalize text: lowercase, lemmatize, and remove stopwords.",178.68,2.39,0.58,0
+450,talk31.mp3,74.74,Slide 4,"Step 3 – Classify the sentiment: is it positive, negative, or neutral?",236.2,2.19,0.96,1
+451,talk31.mp3,86.19,,"We can use Naive Bayes, Logistic Regression, or Transformer models.",180.59,2.11,0.19,0
+452,talk31.mp3,96.68,Slide 5,Step 4 – Visualize trends in real-time dashboards.,232.5,2.23,1.44,1
+453,talk31.mp3,104.83,,Graphs can show peaks of negative or positive spikes over time.,165.79,2.31,0.51,0
+454,talk31.mp3,116.76,Slide 6,"Step 5 – Take action: feedback helps in PR, marketing, or politics.",239.8,2.39,1.04,1
+455,talk31.mp3,129.46,,A strong sentiment analysis system can detect early crises.,191.38,2.5,0.41,0
+456,talk31.mp3,139.6,,It empowers real-time decisions from citizen voice.,122.92,2.19,0.49,0
+457,talk31.mp3,146.62,,Keep listening. Social sentiment tells more than surveys.,176.19,2.16,0.45,0
+458,talk32.mp3,0.52,Slide 1,School dropout is a global issue. Can we predict it before it happens?,238.4,2.55,0.52,0
+459,talk32.mp3,14.86,,Data mining allows us to identify at-risk students early.,146.41,2.15,0.13,0
+460,talk32.mp3,23.62,,Let’s explore how we use data to change lives.,194.18,2.32,0.47,0
+461,talk32.mp3,33.9,Slide 2,"Step 1 – Gather historical student data: grades, attendance, and behavior.",236.2,2.37,1.33,1
+462,talk32.mp3,45.31,,"We can also include family background, health, and social indicators.",108.3,2.35,0.24,0
+463,talk32.mp3,56.42,Slide 3,Step 2 – Clean and unify data from different school systems.,235.6,2.14,1.04,1
+464,talk32.mp3,66.77,,Standardizing the data ensures better model accuracy.,179.19,2.13,0.26,0
+465,talk32.mp3,74.55,Slide 4,Step 3 – Train a model: classification algorithms work best here.,237.1,2.15,1.39,1
+466,talk32.mp3,84.81,,Decision trees and random forests help us classify students at risk.,115.57,2.37,0.12,0
+467,talk32.mp3,97.34,Slide 5,Step 4 – Analyze patterns: frequent absences or low scores matter.,233.3,2.35,1.36,1
+468,talk32.mp3,108.6,,Some models weigh emotional health and engagement indicators too.,130.98,2.21,0.18,0
+469,talk32.mp3,118.36,Slide 6,"Step 5 – Intervene: send alerts to teachers, counselors, or parents.",238.9,2.4,1.24,1
+470,talk32.mp3,129.87,,Early warning systems reduce dropout rates dramatically.,121.09,2.48,0.19,0
+471,talk32.mp3,137.53,,These systems empower schools to act before it’s too late.,115.17,2.12,0.22,0
+472,talk32.mp3,146.96,,Let’s turn data into hope for every student.,221.24,2.33,0.35,0
+473,talk33.mp3,0.56,Slide 1,Traffic congestion costs cities millions in lost time and fuel.,235.2,2.42,0.56,0
+474,talk33.mp3,11.14,,How can data mining help us build smarter transport systems?,132.14,2.22,0.21,0
+475,talk33.mp3,20.83,,Let’s explore how we can ease congestion with better insights.,237.98,2.24,0.17,0
+476,talk33.mp3,31.7,Slide 2,"Step 1 – Collect data: GPS from buses, traffic cameras, and sensors.",236.6,2.39,1.27,1
+477,talk33.mp3,44.34,,This gives us real-time and historical movement patterns.,245.04,2.52,0.35,0
+478,talk33.mp3,54.3,Slide 3,Step 2 – Use clustering to identify congestion hotspots.,232.9,2.48,1.32,1
+479,talk33.mp3,64.03,,"We can group areas by travel speed, volume, and delays.",179.26,2.37,0.17,0
+480,talk33.mp3,75.43,Slide 4,Step 3 – Predict rush hours using time-series models.,231.4,2.44,1.24,1
+481,talk33.mp3,85.06,,This lets city planners adjust signals and dispatches.,108.6,2.27,0.22,0
+482,talk33.mp3,94.16,Slide 5,Step 4 – Recommend route alternatives to drivers.,240.6,2.4,1.32,1
+483,talk33.mp3,102.83,,Apps like Waze already use crowd-sourced data for this.,146.8,2.32,0.44,0
+484,talk33.mp3,112.72,Slide 6,Step 5 – Improve infrastructure based on data findings.,239.3,2.19,0.94,1
+485,talk33.mp3,121.65,,"If a street is always congested, maybe it needs redesign.",216.63,2.43,0.48,0
+486,talk33.mp3,132.31,,"Urban planners can prioritize based on evidence, not guesswork.",145.62,2.36,0.25,0
+487,talk33.mp3,141.74,,"That’s how data can drive smoother, smarter cities.",99.36,2.27,0.32,0
+488,talk34.mp3,0.3,Slide 1,"Early detection can save lives, especially in chronic diseases.",233.9,2.53,0.3,0
+489,talk34.mp3,10.65,,Mining health records reveals hidden patterns before symptoms arise.,176.87,2.11,0.59,0
+490,talk34.mp3,19.04,,Let’s look at how data science helps doctors act sooner.,224.44,2.25,0.25,0
+491,talk34.mp3,30.15,Slide 2,Step 1 – Gather anonymized patient data from hospitals and clinics.,231.6,2.13,1.47,1
+492,talk34.mp3,40.47,,"This includes lab results, vitals, and diagnostic images.",216.33,2.46,0.28,0
+493,talk34.mp3,50.04,Slide 3,Step 2 – Clean and normalize the data for accurate analysis.,229.2,2.43,1.13,1
+494,talk34.mp3,61.72,,"Remove duplicates, fill missing values, and standardize terms.",113.9,2.25,0.23,0
+495,talk34.mp3,70.61,Slide 4,Step 3 – Use classification models to predict disease risk.,239.8,2.42,1.17,1
+496,talk34.mp3,81.21,,Algorithms like decision trees or neural nets flag anomalies.,196.01,2.28,0.23,0
+497,talk34.mp3,90.98,Slide 5,Step 4 – Alert healthcare providers for follow-up.,232.1,2.45,0.98,1
+498,talk34.mp3,99.53,,Automated alerts reduce diagnostic delays significantly.,121.38,2.31,0.15,0
+499,talk34.mp3,106.36,Slide 6,Step 5 – Improve over time with feedback from outcomes.,236.3,2.29,0.89,1
+500,talk34.mp3,116.73,,Systems learn from both correct and false positives.,121.0,2.54,0.55,0
+501,talk34.mp3,125.61,,This creates a loop that enhances accuracy with each case.,229.22,2.22,0.18,0
+502,talk34.mp3,135.71,Slide 7,Data mining turns raw numbers into proactive healthcare.,240.2,2.16,0.58,0
+503,talk35.mp3,0.33,Slide 1,Did you know data mining is transforming education?,235.2,2.37,0.33,0
+504,talk35.mp3,9.03,,It helps educators understand learning patterns and predict outcomes.,126.2,2.55,0.57,0
+505,talk35.mp3,19.3,,Let’s explore how this works in practice.,128.44,2.28,0.44,0
+506,talk35.mp3,27.53,Slide 2,Step 1 – Collect data from learning management systems (LMS).,237.3,2.13,1.39,1
+507,talk35.mp3,36.85,,"This includes time spent on tasks, quiz results, and discussion activity.",85.11,2.26,0.19,0
+508,talk35.mp3,48.41,Slide 3,Step 2 – Use clustering to group students by learning style.,232.7,2.34,0.91,1
+509,talk35.mp3,59.6,,"Some learn best through videos, others via practice or collaboration.",228.66,2.18,0.15,0
+510,talk35.mp3,70.16,Slide 4,Step 3 – Identify at-risk students early.,240.6,2.41,1.22,1
+511,talk35.mp3,77.54,,"Models predict dropouts based on participation, grades, and timing.",215.78,2.57,0.15,0
+512,talk35.mp3,88.79,Slide 5,Step 4 – Personalize learning content dynamically.,238.1,2.31,1.34,1
+513,talk35.mp3,96.22,,Adaptive systems recommend content tailored to student performance.,188.51,2.27,0.5,0
+514,talk35.mp3,105.2,Slide 6,Step 5 – Evaluate effectiveness through feedback loops.,234.8,2.29,1.2,1
+515,talk35.mp3,113.23,,Educators adjust strategies based on real-time learning analytics.,208.79,2.15,0.17,0
+516,talk35.mp3,121.02,Slide 7,"With data mining, education becomes more responsive and inclusive.",241.5,2.51,0.42,0
+517,talk35.mp3,130.9,,It’s about empowering every student to succeed.,110.09,2.29,0.2,0
+518,talk36.mp3,0.15,Slide 1,Social media generates massive data every second.,237.5,2.28,0.15,0
+519,talk36.mp3,7.17,,Data mining helps us understand user behavior and trends.,160.62,2.41,0.18,0
+520,talk36.mp3,17.03,,Let’s explore how it’s applied in social platforms.,142.95,2.31,0.56,0
+521,talk36.mp3,26.32,Slide 2,"Step 1 – Collect unstructured data from posts, likes, and shares.",240.2,2.4,1.37,1
+522,talk36.mp3,37.91,,APIs and scraping tools are used to extract this data.,100.47,2.13,0.28,0
+523,talk36.mp3,48.12,Slide 3,Step 2 – Perform sentiment analysis using NLP.,235.4,2.48,1.08,1
+524,talk36.mp3,56.99,,We detect emotions behind tweets or comments.,165.21,2.54,0.37,0
+525,talk36.mp3,66.01,Slide 4,Step 3 – Identify influencers through network analysis.,238.7,2.4,1.4,1
+526,talk36.mp3,74.68,,Centrality measures help find the most connected users.,236.92,2.55,0.44,0
+527,talk36.mp3,84.83,Slide 5,Step 4 – Detect trends through hashtag analysis.,236.1,2.17,1.41,1
+528,talk36.mp3,92.5,,Clustering reveals emerging topics and viral content.,91.61,2.32,0.23,0
+529,talk36.mp3,100.8,Slide 6,Step 5 – Predict behavior like churn or engagement.,234.9,2.38,1.34,1
+530,talk36.mp3,110.31,,Classification models help businesses target campaigns better.,133.09,2.37,0.33,0
+531,talk36.mp3,117.97,Slide 7,"In social media, data mining is a key to digital strategy.",239.6,2.29,0.55,0
+532,talk36.mp3,129.15,,It’s how we turn clicks and comments into actionable insights.,119.24,2.26,0.38,0
+533,talk37.mp3,0.52,Slide 1,Student dropout is a major concern in education systems.,236.2,2.16,0.52,0
+534,talk37.mp3,9.45,,Data mining allows us to predict who might leave early.,124.29,2.28,0.6,0
+535,talk37.mp3,19.4,,Let’s see how educational data supports these insights.,234.89,2.18,0.18,0
+536,talk37.mp3,28.12,Slide 2,"Step 1 – Collect data: grades, attendance, and behavior.",239.4,2.44,1.24,1
+537,talk37.mp3,37.97,,More sources mean better prediction power.,162.23,2.2,0.44,0
+538,talk37.mp3,44.58,Slide 3,Step 2 – Explore indicators of risk.,234.5,2.13,0.95,1
+539,talk37.mp3,51.56,,Low performance and poor attendance are common red flags.,161.94,2.36,0.59,0
+540,talk37.mp3,61.69,Slide 4,Step 3 – Build predictive models using classification.,237.9,2.38,1.03,1
+541,talk37.mp3,70.07,,Decision trees and logistic regression are popular choices.,210.49,2.51,0.22,0
+542,talk37.mp3,80.07,Slide 5,Step 4 – Assess the model’s accuracy.,232.6,2.37,1.4,1
+543,talk37.mp3,87.33,,Metrics like precision and recall are key.,110.49,2.26,0.15,0
+544,talk37.mp3,95.21,Slide 6,Step 5 – Intervene early based on predictions.,241.1,2.47,1.1,1
+545,talk37.mp3,104.24,,The goal is to support at-risk students before they drop out.,165.4,2.35,0.56,0
+546,talk37.mp3,115.61,Slide 7,Data can help transform lives when used ethically.,238.2,2.14,0.29,0
+547,talk37.mp3,123.37,,"Predicting dropout is about prevention, not punishment.",155.95,2.36,0.42,0
+548,talk38.mp3,0.32,Slide 1,Chronic diseases like diabetes or hypertension are silent threats.,234.8,2.52,0.32,0
+549,talk38.mp3,10.36,,Early prediction can save lives and reduce costs.,183.49,2.28,0.32,0
+550,talk38.mp3,18.44,,Let’s explore how data mining helps anticipate these risks.,249.93,2.24,0.26,0
+551,talk38.mp3,28.39,Slide 2,"Step 1 – Gather patient data: age, weight, history, and lifestyle.",241.0,2.17,1.31,1
+552,talk38.mp3,39.19,,More variables lead to more accurate predictions.,211.96,2.17,0.57,0
+553,talk38.mp3,46.71,Slide 3,Step 2 – Explore correlations between risk factors.,232.3,2.3,1.01,1
+554,talk38.mp3,54.78,,"Smoking, lack of exercise, and poor diet often co-occur.",150.65,2.38,0.19,0
+555,talk38.mp3,65.16,Slide 4,Step 3 – Use clustering to identify patient segments.,238.6,2.14,1.2,1
+556,talk38.mp3,73.89,,Some patients show high-risk patterns that need priority attention.,221.55,2.54,0.47,0
+557,talk38.mp3,84.6,Slide 5,Step 4 – Apply classification models for diagnosis.,236.1,2.45,0.92,1
+558,talk38.mp3,93.13,,Support Vector Machines and decision trees work well.,113.17,2.37,0.13,0
+559,talk38.mp3,102.49,Slide 6,Step 5 – Assess precision and false positives.,240.0,2.49,1.23,1
+560,talk38.mp3,111.59,,It’s essential to avoid unnecessary alarms while catching true cases.,90.03,2.14,0.56,0
+561,talk38.mp3,121.18,Slide 7,Predictive health analytics is about prevention and quality of life.,239.3,2.32,0.42,0
+562,talk38.mp3,131.58,,"Data, when used ethically, can transform public health.",118.73,2.39,0.46,0
+563,talk39.mp3,0.23,Slide 1,Marketing is no longer based on guesswork. It’s driven by data.,235.9,2.49,0.23,0
+564,talk39.mp3,12.43,,"Every click, like, and scroll tells a story about user behavior.",141.17,2.47,0.46,0
+565,talk39.mp3,24.18,,"Today, we explore how data mining boosts campaign results.",169.25,2.23,0.11,0
+566,talk39.mp3,34.05,Slide 2,"Step 1 – Collect data from email, social media, and website visits.",241.0,2.54,1.27,1
+567,talk39.mp3,47.53,,Tools like Google Analytics and CRMs are key sources.,186.5,2.16,0.41,0
+568,talk39.mp3,57.08,Slide 3,Step 2 – Segment your audience by behavior or interest.,236.7,2.51,1.22,1
+569,talk39.mp3,68.35,,Personalization increases engagement and conversions.,235.25,2.55,0.51,0
+570,talk39.mp3,74.98,Slide 4,Step 3 – Use association rules to find purchase patterns.,239.4,2.18,1.17,1
+571,talk39.mp3,84.75,,For example: “Customers who buy X also buy Y.”,169.13,2.44,0.43,0
+572,talk39.mp3,95.32,Slide 5,Step 4 – Predict churn and retention using classification models.,233.1,2.12,1.16,1
+573,talk39.mp3,104.81,,Logistic regression can identify who may stop buying.,167.71,2.29,0.4,0
+574,talk39.mp3,114.02,Slide 6,Step 5 – Measure campaign ROI with dashboards and KPIs.,240.6,2.34,1.36,1
+575,talk39.mp3,124.16,,"Track click-through rates, cost per lead, and conversions.",93.29,2.37,0.11,0
+576,talk39.mp3,133.15,Slide 7,"In conclusion, marketing powered by data is smarter and sharper.",238.9,2.54,0.86,1
+577,talk39.mp3,144.26,,"Let your next campaign be led by insights, not intuition.",90.76,2.41,0.23,0
+53,talk4.mp3,0.38,Slide 1,Want to get more done in less time? Let’s talk productivity.,229.1,2.18,0.38,0
+54,talk4.mp3,10.79,,"Productivity isn’t about doing more, it’s about doing what matters.",194.22,2.37,0.13,0
+55,talk4.mp3,21.53,,Focus is your most powerful tool.,219.47,2.24,0.59,0
+56,talk4.mp3,28.3,Slide 2,Step 1 – Prioritize your tasks.,231.8,2.54,1.01,1
+57,talk4.mp3,35.09,,Use the Eisenhower Matrix: urgent vs. important.,213.37,2.48,0.25,0
+58,talk4.mp3,42.86,,Plan your top 3 goals for the day.,210.54,2.56,0.33,0
+59,talk4.mp3,52.73,Slide 3,Step 2 – Use time blocks.,227.9,2.22,1.1,1
+60,talk4.mp3,58.69,,Dedicate chunks of time to specific activities.,115.97,2.55,0.25,0
+61,talk4.mp3,66.54,,Breaks help reset your energy.,99.58,2.3,0.2,0
+62,talk4.mp3,72.33,Slide 4,Step 3 – Minimize distractions.,228.4,2.26,0.86,1
+63,talk4.mp3,77.42,,Turn off notifications and close unused tabs.,200.33,2.12,0.25,0
+64,talk4.mp3,84.27,,One task at a time brings better results.,145.78,2.12,0.49,0
+65,talk4.mp3,92.49,Slide 5,Step 4 – Review and adjust.,239.4,2.42,0.95,1
+66,talk4.mp3,98.92,,"At the end of the day, reflect on what worked.",156.34,2.31,0.21,0
+67,talk4.mp3,109.0,,Small tweaks lead to better systems.,90.14,2.21,0.18,0
+68,talk4.mp3,116.06,Slide 6,Step 5 – Rest intentionally.,233.8,2.39,1.37,1
+69,talk4.mp3,121.75,,"Sleep, hobbies, and pauses fuel sustained productivity.",127.83,2.22,0.57,0
+70,talk4.mp3,128.68,,Recharge to perform at your best every day.,90.56,2.37,0.27,0
+578,talk40.mp3,0.51,Slide 1,Education today is being shaped by data more than ever before.,236.1,2.32,0.51,0
+579,talk40.mp3,12.05,,"From student performance to engagement, we can now analyze everything.",175.94,2.48,0.6,0
+580,talk40.mp3,22.89,,Let’s explore how data mining transforms classrooms and outcomes.,157.3,2.54,0.21,0
+581,talk40.mp3,33.87,Slide 2,"Step 1 – Gather data: grades, attendance, online participation.",235.2,2.11,1.19,1
+582,talk40.mp3,42.44,,Learning Management Systems and apps are rich sources of information.,223.46,2.56,0.43,0
+583,talk40.mp3,54.86,Slide 3,Step 2 – Identify at-risk students using classification models.,239.3,2.14,1.45,1
+584,talk40.mp3,63.68,,Early alerts help educators provide support before failure happens.,111.51,2.48,0.56,0
+585,talk40.mp3,74.39,Slide 4,Step 3 – Cluster learners by behavior for personalized pathways.,238.5,2.23,1.15,1
+586,talk40.mp3,84.45,,"Some prefer videos, others excel with quizzes or readings.",89.12,2.16,0.5,0
+587,talk40.mp3,94.1,Slide 5,Step 4 – Predict student success using regression analysis.,234.7,2.31,1.32,1
+588,talk40.mp3,103.6,,Combine factors like past grades and engagement to estimate outcomes.,159.09,2.4,0.59,0
+589,talk40.mp3,115.02,Slide 6,Step 5 – Optimize teaching methods with feedback loops.,240.2,2.28,1.13,1
+590,talk40.mp3,123.99,,Adjust lessons in real-time based on what’s working or not.,124.18,2.13,0.18,0
+591,talk40.mp3,134.56,Slide 7,"In summary, data mining in education improves learning for everyone.",237.6,2.38,1.44,1
+592,talk40.mp3,144.91,,"Let’s teach smarter, using insights that truly make a difference.",93.19,2.52,0.15,0
+593,talk41.mp3,0.24,Slide 1,How do you prevent machines from failing before they break?,237.5,2.28,0.24,0
+594,talk41.mp3,10.52,,Predictive maintenance uses data to forecast equipment issues.,204.56,2.2,0.51,0
+595,talk41.mp3,18.35,,Let’s explore the process behind it.,103.41,2.31,0.29,0
+596,talk41.mp3,25.15,Slide 2,Step 1 – Collect sensor data from machines.,240.2,2.12,0.86,1
+597,talk41.mp3,32.69,,"This includes temperature, vibration, and performance readings.",185.37,2.48,0.27,0
+598,talk41.mp3,41.29,Slide 3,Step 2 – Analyze the data for anomalies.,238.6,2.49,1.16,1
+599,talk41.mp3,50.24,,Use statistical methods or machine learning to spot issues.,131.37,2.37,0.41,0
+600,talk41.mp3,60.35,Slide 4,Step 3 – Build models that predict failure based on patterns.,234.9,2.26,0.97,1
+601,talk41.mp3,71.19,,These models help you act before downtime happens.,113.63,2.47,0.18,0
+602,talk41.mp3,80.75,Slide 5,Step 4 – Automate alerts and maintenance schedules.,243.1,2.36,1.1,1
+603,talk41.mp3,89.36,,This reduces repair costs and extends machine life.,147.66,2.49,0.51,0
+604,talk41.mp3,98.76,Slide 6,"Predictive maintenance saves time, money, and resources.",237.2,2.39,0.87,1
+605,talk42.mp3,0.14,Slide 1,What do your customers feel when they talk about your brand?,236.9,2.47,0.14,0
+606,talk42.mp3,11.91,,Sentiment analysis helps identify emotions in comments.,217.24,2.38,0.13,0
+607,talk42.mp3,19.21,,"Today, I’ll show you how companies use it to improve decisions.",149.7,2.29,0.16,0
+608,talk42.mp3,31.16,Slide 2,"Step 1 – Gather data from social media, surveys, and reviews.",234.5,2.55,1.15,1
+609,talk42.mp3,43.74,,"The more diverse your sources, the better the insights.",208.88,2.35,0.56,0
+610,talk42.mp3,53.65,Slide 3,Step 2 – Use natural language processing to detect emotions.,238.7,2.38,0.84,1
+611,talk42.mp3,64.37,,"Positive, negative, or neutral—each sentiment brings value.",105.71,2.2,0.52,0
+612,talk42.mp3,71.85,Slide 4,Step 3 – Visualize the results with dashboards.,240.3,2.39,0.88,1
+613,talk42.mp3,80.49,,You can quickly spot which products trigger the most emotion.,212.51,2.37,0.45,0
+614,talk42.mp3,91.49,Slide 5,Step 4 – Act on the insights.,235.0,2.19,0.84,1
+615,talk42.mp3,98.25,,"Adjust campaigns, improve customer support, or launch new services.",124.09,2.13,0.19,0
+616,talk42.mp3,106.74,Slide 6,Sentiment analysis gives you a competitive edge.,239.4,2.38,0.28,0
+617,talk42.mp3,114.3,,Listen with data and respond with intelligence.,196.77,2.46,0.42,0
+618,talk43.mp3,0.14,Slide 1,Let’s talk about ethics in data mining — a topic we can’t ignore.,239.8,2.34,0.14,0
+619,talk43.mp3,13.46,,"As we analyze large datasets, privacy and consent become critical.",178.35,2.21,0.28,0
+620,talk43.mp3,23.3,,Misuse of data can lead to discrimination or breaches.,238.31,2.41,0.37,0
+621,talk43.mp3,33.69,Slide 2,Step 1 – Collect data ethically with full transparency.,235.7,2.14,1.1,1
+622,talk43.mp3,42.29,,Always obtain consent and avoid deceptive practices.,148.91,2.31,0.34,0
+623,talk43.mp3,50.33,Slide 3,Step 2 – Anonymize and secure user data.,240.4,2.18,1.11,1
+624,talk43.mp3,58.12,,Remove identifiable information and encrypt sensitive records.,95.92,2.19,0.32,0
+625,talk43.mp3,65.89,Slide 4,Step 3 – Ensure fair use and avoid bias in algorithms.,238.5,2.19,1.2,1
+626,talk43.mp3,76.62,,Test models for fairness and document decision-making criteria.,88.16,2.28,0.4,0
+627,talk43.mp3,85.45,Slide 5,Ethics should guide every step of the data mining lifecycle.,242.3,2.12,1.02,1
+628,talk44.mp3,0.31,Slide 1,Artificial Intelligence is revolutionizing the way industries operate.,243.7,2.29,0.31,0
+629,talk44.mp3,8.56,,"From healthcare to manufacturing, AI is driving change.",221.43,2.34,0.4,0
+630,talk44.mp3,17.0,,Let’s explore how AI is impacting different sectors.,171.58,2.33,0.42,0
+631,talk44.mp3,26.33,Slide 2,Step 1 – Healthcare: AI assists in diagnosis and treatment planning.,237.4,2.28,1.34,1
+632,talk44.mp3,37.25,,Algorithms can detect diseases from images faster than humans.,212.92,2.49,0.17,0
+633,talk44.mp3,48.34,Slide 3,Step 2 – Finance: AI detects fraud and predicts market trends.,241.6,2.17,1.48,1
+634,talk44.mp3,58.68,,It helps automate trading and manage risks in real time.,123.68,2.34,0.11,0
+635,talk44.mp3,69.92,Slide 4,Step 3 – Retail: AI personalizes shopping experiences.,239.8,2.13,1.22,1
+636,talk44.mp3,77.45,,Recommendation engines boost sales and customer loyalty.,141.94,2.13,0.22,0
+637,talk44.mp3,84.84,Slide 5,Step 4 – Manufacturing: Smart factories increase efficiency.,238.0,2.37,1.0,1
+638,talk44.mp3,93.43,,Robots and sensors optimize production and detect issues early.,89.97,2.36,0.47,0
+639,talk44.mp3,103.66,Slide 6,Step 5 – Education: AI enables personalized learning.,240.2,2.51,1.12,1
+640,talk44.mp3,112.61,,Tools like adaptive quizzes and AI tutors help students thrive.,243.65,2.36,0.35,0
+641,talk44.mp3,122.91,Slide 7,"AI continues to evolve, shaping our future across every domain.",243.0,2.55,0.18,0
+642,talk44.mp3,134.41,,Embracing it responsibly will unlock incredible potential.,195.2,2.12,0.58,0
+643,talk45.mp3,0.53,Slide 1,"In today’s digital world, cybersecurity is more crucial than ever.",240.5,2.15,0.53,0
+644,talk45.mp3,10.27,,"Every day, systems face threats from hackers and malware.",238.98,2.12,0.53,0
+645,talk45.mp3,18.75,,Let’s understand why cybersecurity matters and how to protect ourselves.,128.81,2.19,0.3,0
+646,talk45.mp3,29.28,Slide 2,Step 1 – Protect your data: Use strong passwords and encryption.,239.1,2.35,1.14,1
+647,talk45.mp3,40.53,,Never reuse passwords and consider using a password manager.,185.89,2.4,0.17,0
+648,talk45.mp3,51.01,Slide 3,Step 2 – Be cautious online: Avoid suspicious links and attachments.,241.7,2.12,1.23,1
+649,talk45.mp3,61.12,,Phishing attacks often look real—think before you click.,196.95,2.54,0.11,0
+650,talk45.mp3,70.8,Slide 4,Step 3 – Keep systems updated: Install patches and updates regularly.,238.6,2.49,0.97,1
+651,talk45.mp3,82.86,,Outdated software is a common entry point for attackers.,137.4,2.24,0.33,0
+652,talk45.mp3,92.9,Slide 5,Step 4 – Use antivirus and firewalls to detect and block threats.,243.3,2.14,1.4,1
+653,talk45.mp3,104.01,,These tools are your digital bodyguards against known risks.,224.94,2.18,0.1,0
+654,talk45.mp3,113.58,Slide 6,Step 5 – Educate yourself and others on safe practices.,236.4,2.16,1.16,1
+655,talk45.mp3,123.3,,Awareness reduces vulnerability and builds strong habits.,241.28,2.16,0.46,0
+656,talk45.mp3,130.59,Slide 7,"In summary, stay alert, stay updated, and stay protected.",242.0,2.34,0.81,1
+657,talk45.mp3,140.08,,Cybersecurity is everyone’s responsibility—start today.,231.0,2.21,0.47,0
+658,talk46.mp3,0.22,Slide 1,Living sustainably doesn’t mean drastic changes—it starts with small steps.,239.7,2.27,0.22,0
+659,talk46.mp3,10.46,,Every action we take can reduce our environmental footprint.,206.95,2.56,0.51,0
+660,talk46.mp3,20.72,,Let’s look at simple habits that make a real difference.,130.78,2.42,0.39,0
+661,talk46.mp3,32.37,Slide 2,Step 1 – Reduce single-use plastics.,241.5,2.54,1.28,1
+662,talk46.mp3,39.13,,"Use reusable bags, bottles, and containers in your daily life.",131.47,2.17,0.22,0
+663,talk46.mp3,49.63,Slide 3,Step 2 – Save energy at home.,238.9,2.28,1.2,1
+664,talk46.mp3,56.98,,Turn off lights when not in use and unplug devices.,243.95,2.36,0.51,0
+665,talk46.mp3,68.3,Slide 4,Step 3 – Choose sustainable transportation.,236.1,2.14,1.21,1
+666,talk46.mp3,74.03,,"Walk, bike, or use public transport whenever possible.",86.7,2.1,0.23,0
+667,talk46.mp3,82.31,Slide 5,Step 4 – Support local and eco-friendly products.,243.7,2.41,1.08,1
+668,talk46.mp3,91.01,,Buying local reduces emissions and supports communities.,203.15,2.4,0.43,0
+669,talk46.mp3,99.46,Slide 6,Step 5 – Educate others about sustainable choices.,240.6,2.29,1.25,1
+670,talk46.mp3,107.65,,Inspire your family and friends to join your efforts.,201.53,2.33,0.34,0
+671,talk46.mp3,116.83,Slide 7,"Small changes, multiplied by millions, create real impact.",244.4,2.29,0.2,0
+672,talk46.mp3,125.1,,Start today—our planet depends on it.,187.74,2.11,0.41,0
+673,talk47.mp3,0.28,Slide 1,Technology is powerful—but only when it serves our well-being.,240.2,2.26,0.28,0
+674,talk47.mp3,9.6,,"Today, we’ll explore how to use tech mindfully.",248.37,2.18,0.6,0
+675,talk47.mp3,17.41,,Let’s start creating boundaries that work for you.,136.46,2.15,0.34,0
+676,talk47.mp3,26.11,Slide 2,Step 1 – Limit screen time.,242.3,2.55,1.33,1
+677,talk47.mp3,33.05,,Use apps or timers to set healthy limits on usage.,141.1,2.38,0.38,0
+678,talk47.mp3,44.26,Slide 3,Step 2 – Create device-free zones.,237.8,2.44,1.01,1
+679,talk47.mp3,51.03,,No phones at the dinner table or during sleep.,98.03,2.25,0.5,0
+680,talk47.mp3,61.04,Slide 4,Step 3 – Be intentional with social media.,241.1,2.28,1.33,1
+681,talk47.mp3,69.32,,"Follow what inspires you, unfollow what drains you.",158.06,2.21,0.46,0
+682,talk47.mp3,77.86,Slide 5,Step 4 – Take regular digital detoxes.,238.2,2.15,0.96,1
+683,talk47.mp3,84.66,,A weekend offline can do wonders for your mind.,128.07,2.18,0.35,0
+684,talk47.mp3,93.9,Slide 6,Step 5 – Reclaim your focus.,244.8,2.47,0.83,1
+685,talk47.mp3,100.58,,Turn off notifications and avoid multitasking.,141.66,2.42,0.33,0
+686,talk47.mp3,107.02,Slide 7,Technology should enhance life—not control it.,243.6,2.36,0.22,0
+687,talk47.mp3,113.65,,Take charge. Live more intentionally.,222.7,2.32,0.56,0
+688,talk48.mp3,0.27,Slide 1,Why do habits matter? Because they shape your future.,239.2,2.53,0.27,0
+689,talk48.mp3,10.61,,"Today, let’s explore how to build strong, lasting habits.",239.35,2.13,0.58,0
+690,talk48.mp3,19.71,Slide 2,Step 1 – Start small.,236.1,2.23,0.89,1
+691,talk48.mp3,24.91,,"Tiny changes, like 5 minutes of reading daily, lead to big results.",115.65,2.26,0.42,0
+692,talk48.mp3,37.88,Slide 3,Step 2 – Be consistent.,240.6,2.47,1.34,1
+693,talk48.mp3,43.33,,Repeating the same action daily strengthens the habit loop.,146.46,2.56,0.16,0
+694,talk48.mp3,54.4,Slide 4,Step 3 – Use triggers.,234.4,2.21,1.2,1
+695,talk48.mp3,59.29,,"Tie your habit to something else, like brushing your teeth.",238.22,2.51,0.15,0
+696,talk48.mp3,70.87,Slide 5,Step 4 – Track your progress.,242.5,2.49,0.82,1
+697,talk48.mp3,77.59,,Visual trackers or journals can boost motivation.,95.2,2.2,0.32,0
+698,talk48.mp3,85.56,Slide 6,Step 5 – Celebrate wins.,238.9,2.29,1.37,1
+699,talk48.mp3,90.68,,Even small rewards reinforce your new behaviors.,100.24,2.29,0.21,0
+700,talk48.mp3,98.41,Slide 7,Final thought: habits build identity.,245.3,2.56,0.86,1
+701,talk48.mp3,104.19,,"Every time you act, you’re casting a vote for who you want to become.",111.86,2.18,0.3,0
+702,talk48.mp3,117.83,,Start now—become the person you aim to be.,183.21,2.47,0.56,0
+703,talk49.mp3,0.46,Slide 1,What is critical thinking? It’s the ability to analyze and evaluate information objectively.,241.3,2.26,0.46,0
+704,talk49.mp3,13.36,,"In today’s world, critical thinking is a must-have skill.",109.83,2.44,0.31,0
+705,talk49.mp3,23.66,Slide 2,Step 1 – Ask better questions.,235.7,2.3,0.89,1
+706,talk49.mp3,29.72,,Go beyond “what” and explore the “why” and “how.”,244.73,2.37,0.14,0
+707,talk49.mp3,40.19,Slide 3,Step 2 – Check your biases.,238.1,2.49,1.33,1
+708,talk49.mp3,47.02,,Be aware of personal assumptions that cloud your judgment.,158.71,2.48,0.43,0
+709,talk49.mp3,57.86,Slide 4,Step 3 – Evaluate evidence.,233.3,2.5,1.27,1
+710,talk49.mp3,63.6,,"Look for facts, sources, and logical reasoning.",167.75,2.13,0.39,0
+711,talk49.mp3,71.45,Slide 5,Step 4 – Consider multiple perspectives.,240.2,2.42,1.46,1
+712,talk49.mp3,78.26,,Great thinkers weigh different sides before reaching conclusions.,125.7,2.17,0.58,0
+713,talk49.mp3,86.73,Slide 6,Step 5 – Reflect and revise.,236.5,2.29,1.03,1
+714,talk49.mp3,93.04,,Take time to reflect on your thought process and adjust.,162.71,2.36,0.42,0
+715,talk49.mp3,104.49,Slide 7,Final insight: critical thinking takes practice.,243.6,2.29,1.34,1
+716,talk49.mp3,110.84,,It’s a muscle—train it daily to make sharper decisions.,194.22,2.34,0.46,0
+717,talk49.mp3,120.35,,"Stay curious, question deeply, and think clearly.",208.94,2.57,0.49,0
+71,talk5.mp3,0.59,Slide 1,Want to feel more confident when speaking in public? Let’s start here.,237.2,2.27,0.59,0
+72,talk5.mp3,12.6,,Confidence comes from preparation and mindset.,230.07,2.48,0.34,0
+73,talk5.mp3,19.17,,Let’s explore how you can own the stage.,125.16,2.48,0.19,0
+74,talk5.mp3,28.48,Slide 2,"Step 1 – Practice out loud, often.",230.3,2.32,0.81,1
+75,talk5.mp3,35.77,,Rehearsing trains your brain to feel comfortable.,176.96,2.26,0.33,0
+76,talk5.mp3,43.0,,Use mirrors or record yourself for feedback.,91.43,2.27,0.45,0
+77,talk5.mp3,50.93,Slide 3,Step 2 – Focus on your audience.,225.1,2.48,1.12,1
+78,talk5.mp3,58.5,,"Speak to connect, not to impress.",195.03,2.25,0.13,0
+79,talk5.mp3,64.44,,Make eye contact and adjust to their reactions.,138.3,2.2,0.15,0
+80,talk5.mp3,73.26,Slide 4,Step 3 – Control your breathing.,227.3,2.14,1.28,1
+81,talk5.mp3,79.01,,Deep breathing keeps nerves under control.,233.16,2.32,0.24,0
+82,talk5.mp3,85.16,,Inhale slowly before key points.,231.54,2.32,0.19,0
+83,talk5.mp3,91.43,Slide 5,Step 4 – Start with a story.,229.8,2.49,1.3,1
+84,talk5.mp3,99.01,,Stories create connection and hold attention.,138.67,2.2,0.11,0
+85,talk5.mp3,105.16,,Keep it personal and relevant.,233.66,2.28,0.49,0
+86,talk5.mp3,110.88,Slide 6,Step 5 – Reflect and improve.,236.3,2.48,0.83,1
+87,talk5.mp3,117.58,,"After each talk, ask: What went well? What can improve?",249.37,2.48,0.33,0
+88,talk5.mp3,128.61,,Growth comes from reviewing and adjusting.,221.19,2.28,0.4,0
+718,talk50.mp3,0.44,Slide 1,Failure is not the end—it’s feedback.,242.8,2.16,0.44,0
+719,talk50.mp3,6.4,,Every setback holds a lesson if you’re willing to learn.,209.39,2.42,0.41,0
+720,talk50.mp3,17.62,Slide 2,Step 1 – Reframe your mindset.,239.1,2.28,0.84,1
+721,talk50.mp3,23.62,,Don’t see failure as defeat—see it as data.,180.35,2.16,0.14,0
+722,talk50.mp3,32.02,Slide 3,Step 2 – Analyze what went wrong.,231.9,2.17,1.0,1
+723,talk50.mp3,38.75,,"Break it down: was it planning, timing, or effort?",234.22,2.54,0.22,0
+724,talk50.mp3,50.04,Slide 4,Step 3 – Adjust your approach.,238.7,2.51,1.49,1
+725,talk50.mp3,56.79,,Apply the lessons and iterate your plan.,219.87,2.52,0.29,0
+726,talk50.mp3,65.65,Slide 5,Step 4 – Build resilience.,244.3,2.56,1.3,1
+727,talk50.mp3,71.57,,Embrace challenges as opportunities to grow stronger.,209.91,2.2,0.44,0
+728,talk50.mp3,79.23,Slide 6,Step 5 – Keep moving forward.,237.4,2.27,1.06,1
+729,talk50.mp3,85.29,,Success often follows the most failures. Don’t stop.,94.17,2.41,0.22,0
+730,talk50.mp3,94.65,Slide 7,Final thought: failure is part of your success story.,245.6,2.33,1.1,1
+731,talk50.mp3,103.95,,"Own it, learn from it, and use it to rise higher.",86.13,2.3,0.31,0
+732,talk50.mp3,115.01,,You’re not starting from scratch—you’re starting from experience.,120.05,2.27,0.22,0
+89,talk6.mp3,0.31,Slide 1,Want to learn faster and retain more? Let’s dive into it.,244.5,2.31,0.31,0
+90,talk6.mp3,11.31,,Learning is a skill you can master with the right methods.,224.4,2.24,0.11,0
+91,talk6.mp3,22.36,,Let’s explore the techniques.,126.09,2.54,0.49,0
+92,talk6.mp3,28.11,Slide 2,Step 1 – Use active recall.,229.1,2.16,1.4,1
+93,talk6.mp3,34.15,,Don’t just reread. Ask yourself questions and answer from memory.,180.16,2.54,0.48,0
+94,talk6.mp3,45.58,,This strengthens connections in your brain.,96.1,2.42,0.55,0
+95,talk6.mp3,52.78,Slide 3,Step 2 – Space out your study sessions.,234.8,2.35,0.97,1
+96,talk6.mp3,61.2,,Spaced repetition beats cramming every time.,100.66,2.12,0.37,0
+97,talk6.mp3,67.0,,Study a little over several days.,249.82,2.32,0.34,0
+98,talk6.mp3,73.98,Slide 4,Step 3 – Teach what you learn.,228.3,2.29,1.02,1
+99,talk6.mp3,81.39,,Explaining concepts to others reveals what you truly know.,138.9,2.18,0.54,0
+100,talk6.mp3,90.35,,Use simple words and examples.,208.45,2.41,0.55,0
+101,talk6.mp3,96.99,Slide 5,Step 4 – Stay curious and take breaks.,230.7,2.55,1.48,1
+102,talk6.mp3,106.15,,Curiosity boosts focus. Breaks help consolidate memory.,218.1,2.36,0.41,0
+103,talk6.mp3,113.79,,"Use Pomodoro: 25 minutes on, 5 minutes off.",226.57,2.43,0.56,0
+104,talk6.mp3,123.13,Slide 6,Final thought – Practice beats perfection.,240.4,2.13,1.01,1
+105,talk6.mp3,128.96,,Learning is a journey. Show up daily and improve over time.,249.61,2.29,0.35,0
+106,talk6.mp3,140.08,,You’ve got this!,124.85,2.15,0.33,0
+107,talk7.mp3,0.24,Slide 1,Want to improve your public speaking skills? Let’s go!,238.7,2.39,0.24,0
+108,talk7.mp3,10.04,,"Speaking well is not a talent, it’s a trainable skill.",91.66,2.54,0.58,0
+109,talk7.mp3,21.09,,Here are four key steps to help you shine on stage.,152.85,2.41,0.17,0
+110,talk7.mp3,33.35,Slide 2,Step 1 – Know your audience.,243.3,2.14,0.89,1
+111,talk7.mp3,39.09,,Adapt your message to what matters to them.,106.46,2.27,0.24,0
+112,talk7.mp3,47.11,,Use examples they relate to.,88.7,2.36,0.24,0
+113,talk7.mp3,53.37,Slide 3,Step 2 – Rehearse with intention.,230.3,2.29,1.2,1
+114,talk7.mp3,59.86,,Don’t memorize—practice how you’ll deliver.,144.47,2.49,0.6,0
+115,talk7.mp3,65.32,,Record yourself and listen for improvement.,214.32,2.48,0.13,0
+116,talk7.mp3,72.72,Slide 4,Step 3 – Use your voice and body.,232.8,2.39,1.02,1
+117,talk7.mp3,81.05,,Pause for impact. Move with purpose.,178.42,2.27,0.14,0
+118,talk7.mp3,87.07,,"Look at your audience, not your notes.",136.61,2.22,0.18,0
+119,talk7.mp3,95.05,Slide 5,Step 4 – Handle nerves with confidence.,229.7,2.15,1.32,1
+120,talk7.mp3,101.86,,"Take deep breaths. Focus on helping, not impressing.",192.97,2.27,0.36,0
+121,talk7.mp3,109.87,,"Remember, people want you to succeed.",123.28,2.29,0.23,0
+122,talk7.mp3,116.75,Slide 6,"Final message – Speak to connect, not to perform.",245.5,2.42,0.99,1
+123,talk7.mp3,126.23,,The best speakers make you feel seen and understood.,87.37,2.41,0.14,0
+124,talk7.mp3,135.77,,Go share your message. The world needs your voice.,211.12,2.13,0.25,0
+125,talk8.mp3,0.58,Slide 1,Data mining is more than math – it’s about real-world impact.,237.4,2.28,0.58,0
+126,talk8.mp3,11.9,,Think of it as turning data into smarter decisions.,187.92,2.18,0.57,0
+127,talk8.mp3,20.58,,Let’s explore SEMMA with a startup case study.,210.78,2.17,0.27,0
+128,talk8.mp3,29.45,Slide 2,Step 1 – Sample. The startup gathers customer sign-up data.,235.7,2.49,1.43,1
+129,talk8.mp3,40.67,,They focus on active users from the last 3 months.,91.42,2.12,0.55,0
+130,talk8.mp3,50.68,Slide 3,Step 2 – Explore. They analyze engagement across features.,238.9,2.3,0.93,1
+131,talk8.mp3,60.07,,They find that users who watch intro videos stay longer.,223.12,2.18,0.51,0
+132,talk8.mp3,70.47,Slide 4,Step 3 – Modify. They create new variables like session time.,236.6,2.51,1.06,1
+133,talk8.mp3,82.45,,These features help model user retention better.,187.22,2.36,0.15,0
+134,talk8.mp3,90.37,Slide 5,Step 4 – Model. They use decision trees to predict churn.,233.3,2.21,0.84,1
+135,talk8.mp3,101.37,,The model highlights users who skipped onboarding steps.,177.96,2.33,0.58,0
+136,talk8.mp3,110.24,Slide 6,Step 5 – Assess. They validate accuracy with test users.,239.0,2.44,0.88,1
+137,talk8.mp3,120.81,,Precision is key when acting on results.,188.06,2.55,0.11,0
+138,talk8.mp3,129.48,Slide 7,"Thanks to SEMMA, they reduced churn by 15%.",245.6,2.2,1.02,1
+139,talk8.mp3,137.34,,"Smart data, smart growth.",227.63,2.51,0.32,0
+140,talk9.mp3,0.45,Slide 1,Let’s talk about data quality — it’s the foundation of insights.,232.5,2.54,0.45,0
+141,talk9.mp3,12.89,,"Without clean data, your models can mislead.",181.84,2.53,0.47,0
+142,talk9.mp3,21.08,,Let’s walk through how to assess and improve data quality.,180.86,2.4,0.6,0
+143,talk9.mp3,32.77,Slide 2,Step 1 – Accuracy. Is your data correct and verifiable?,239.9,2.39,1.4,1
+144,talk9.mp3,43.38,,Cross-check sources and run validation rules.,248.46,2.29,0.37,0
+145,talk9.mp3,50.17,Slide 3,Step 2 – Completeness. Are there missing values?,233.7,2.45,0.9,1
+146,talk9.mp3,58.87,,Gaps can cause wrong assumptions in analysis.,209.86,2.35,0.3,0
+147,talk9.mp3,67.38,Slide 4,Step 3 – Consistency. Does your data align across sources?,240.3,2.42,1.46,1
+148,talk9.mp3,78.34,,Use standard formats and data dictionaries.,157.98,2.3,0.59,0
+149,talk9.mp3,85.29,Slide 5,Step 4 – Timeliness. Is the data up-to-date?,236.6,2.44,1.03,1
+150,talk9.mp3,94.0,,Outdated data can lead to poor business decisions.,201.72,2.48,0.35,0
+151,talk9.mp3,103.76,Slide 6,Step 5 – Relevance. Does the data serve your objective?,237.9,2.17,1.25,1
+152,talk9.mp3,113.27,,Don’t collect more than you need — stay focused.,149.22,2.49,0.21,0
+153,talk9.mp3,123.24,Slide 7,Data quality isn’t optional — it’s strategic.,243.1,2.35,0.37,0
+154,talk9.mp3,130.74,,"The better your input, the better your output.",122.76,2.49,0.45,0
